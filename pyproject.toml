@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wifiguard"
+version = "1.0.0"
+description = "مراقبة وإدارة شبكة الواي فاي: معرفة الأجهزة، استهلاك كل شخص، حجب وتحجيم الاستخدام"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+wifiguard = "wifiguard.__main__:main"
+
+[tool.setuptools]
+packages = ["wifiguard", "wifiguard.core"]
